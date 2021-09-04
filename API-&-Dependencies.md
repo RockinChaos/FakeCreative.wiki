@@ -34,7 +34,7 @@ If you wish to see a method added feel free to submit a request on [GitHub](http
 
 If you are using FakeCreative 's API, you first have to import it into your project.
 
-To import FakeCreative, simply add the following code to your pom.xml Replace {VERSION} with the version with the current release or snapshot version. This should look like `1.0.0-RELEASE` or `1.0.1-SNAPSHOT` as an example.
+To import FakeCreative, simply add the following code to your pom.xml Replace {VERSION} with the version with the current release or snapshot version. This should look like `1.0.1-SNAPSHOT` or `1.0.2-SNAPSHOT` as an example. Never use `RELEASE` as the release version is not available for public access. The latest snapshot or snapshot corresponding after the release version such as the `v1.0.0` release you should use the `v1.0.1-SNAPSHOT`.
 ```
     <repositories>
     <!--CraftationGaming Repository-->
