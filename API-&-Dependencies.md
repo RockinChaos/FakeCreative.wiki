@@ -61,7 +61,7 @@ FakeCreative supports PlaceholderAPI, meaning it can hook into the plugin and us
 
 
 ## How does [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) work?
-There is nothing here that the user needs to configure, this should automatically fix and player heads given by FakeCreative.
+There is nothing here that the user needs to configure, this should automatically fix any issues with handling the creative tabs.
 I highly suggest using ProtocolLib as it may resolve any issues you experience with the creative tabs!
 
 
