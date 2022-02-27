@@ -12,7 +12,7 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 </p>
 
 <p align="center">
-FakeCreative-v1.0.1-SNAPSHOT
+FakeCreative-v1.0.2-SNAPSHOT
 </p>
 
 ## Changelog
