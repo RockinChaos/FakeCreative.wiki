@@ -16,4 +16,4 @@
 
 [<img src="https://i.imgur.com/McCwBer.png">](https://github.com/RockinChaos/ItemJoin/wiki)
 [<img src="https://i.imgur.com/NTwyxq1.png">](https://github.com/RockinChaos/SignUtils/wiki)
-[<img src="https://i.imgur.com/IOU7v0G.png">](https://github.com/RockinChaos/CloudSync/wiki)
+[<img src="https://i.imgur.com/lss4q1E.png">](https://github.com/RockinChaos/CloudSync/wiki)
