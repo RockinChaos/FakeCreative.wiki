@@ -10,11 +10,11 @@ All plugins listed below are optional and are NOT required, FakeCreative has abs
 
 
 ## FakeCreative 's Custom API?
-FakeCreative does in-fact allow other plugins to hook into it if needed. All API options are located under `me.RockinChaos.fakecreative.api.FakeCreative API`.
+FakeCreative does in-fact allow other plugins to hook into it if needed. All API options are located under `me.RockinChaos.fakecreative.api.FakeCreativeAPI`.
 
 Example of the API usage; 
 
-`me.RockinChaos.fakecreative.api.FakeCreative API.isCreativeMode(player, true)` - You can as a plugin developer, check if a player is in fake creative mode.
+`me.RockinChaos.fakecreative.api.FakeCreativeAPI.isCreativeMode(player, true)` - You can as a plugin developer, check if a player is in fake creative mode.
 
 There are A LOT of available API methods and more are constantly being added. You can see all available methods here; [Available Methods](https://github.com/RockinChaos/FakeCreative/blob/master/src/me/RockinChaos/fakecreative/api/FakeCreativeAPI.java).
 
