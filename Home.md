@@ -15,7 +15,7 @@
 <details>
   <summary> Click to View<p align="center"><b>English Video(s)</b></p></summary>
 <p align="center">
-N/A
+[![](http://img.youtube.com/vi/AXckHc2T0BE/0.jpg)](https://youtu.be/AXckHc2T0BE "")
 </p></details>
 
 ## Configs
