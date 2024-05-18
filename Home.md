@@ -6,7 +6,7 @@
 </p>
 
 ## Introduction
-* [Functions](https://github.com/RockinChaos/FakeCreative/wiki/Function) - General tips for how to use FakeCreative, this includes questions users ask the most about and how FakeCreative functions.
+* [Functions](https://github.com/RockinChaos/FakeCreative/wiki/Functions) - General tips for how to use FakeCreative, this includes questions users ask the most about and how FakeCreative functions.
 * [Commands](https://github.com/RockinChaos/FakeCreative/wiki/Commands) - The list of commands that can be executed showing examples and their respective permissions.
 * [Permissions](https://github.com/RockinChaos/FakeCreative/wiki/Permissions) - The list of command permissions.
 
