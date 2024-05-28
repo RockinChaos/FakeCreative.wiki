@@ -2,7 +2,7 @@
 ---
 
 <p align="center">
-FakeCreative-v1.0.4-RELEASE
+FakeCreative-v1.0.5-RELEASE
 </p>
 
 ## Changelog
@@ -45,7 +45,7 @@ FakeCreative-v1.0.4-RELEASE
 
 
 <p align="center">
-FakeCreative-v1.0.4-RELEASE
+FakeCreative-v1.0.3-RELEASE
 </p>
 
 ## Changelog
