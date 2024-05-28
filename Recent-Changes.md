@@ -2,7 +2,50 @@
 ---
 
 <p align="center">
-FakeCreative-v1.0.3-RELEASE
+FakeCreative-v1.0.4-RELEASE
+</p>
+
+## Changelog
+
+**Added:**
+* 1.20.5 & 1.20.6 Support.
+* Self-Drops preference in the config.yml and per-player preferences.
+  * You can now prevent players or individual players can specify the prevention of dropping items manually and on death while in creative.
+  * You must add `Self-Drops: true` to your config.yml under the Preferences section to utilize this new feature.
+* Item-Store preference in the config.yml and per-player preferences.
+  * You can now prevent players or individual players can specify the prevention of storing items while in creative.
+  * You must add `Item-Store: true` to your config.yml under the Preferences section to utilize this new feature.
+ * Creative menu blacklisting.
+   * You can now blacklist specific item materials from the creative menu.
+   * This takes a list input of material names to be blacklisted.
+   * You must add the following (new) `Settings` section to your config.yml to utilize this feature.
+```
+Settings:
+  Creative-Blacklist:
+    - BEDROCK
+    - BARRIER
+```
+
+**Fixed:**
+* Minor bugfixes.
+
+
+---
+
+<p align="center">
+FakeCreative-v1.0.4-RELEASE
+</p>
+
+## Changelog
+
+**Fixed:**
+* SkinsRestorer API Bugfix.
+  * Would simply prevent the skull preference from loading.
+
+
+
+<p align="center">
+FakeCreative-v1.0.4-RELEASE
 </p>
 
 ## Changelog
