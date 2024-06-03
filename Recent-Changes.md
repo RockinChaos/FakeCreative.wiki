@@ -1,6 +1,31 @@
 ![](https://i.imgur.com/JYZGbXw.png)
 ---
 
+
+<p align="center">
+FakeCreative-v1.0.6-RELEASE
+</p>
+
+## Changelog
+
+**Fixed:**
+* 1.17.0 - 1.17.1 bug with not being able to join the server when defining a custom book item.
+* Legacy PotionMeta bug.
+  * ItemMeta was incorrectly specified in the reflection.
+* Another VirusTotal false-flag.
+  * This is very unlikely to happen again, the method has been entirely rewritten.
+* Other Legacy Minecraft bugs.
+
+
+
+**Changed:**
+* Dump URL is now interactable.
+  * Easier to copy the URL.
+
+
+---
+
+
 <p align="center">
 FakeCreative-v1.0.5-RELEASE
 </p>
