@@ -1,6 +1,28 @@
 ![](https://i.imgur.com/JYZGbXw.png)
 ---
 
+<p align="center">
+FakeCreative-v1.0.7-RELEASE
+</p>
+
+## Changelog
+
+**Added:**
+* 1.21 & 1.21.1 Support.
+* Folia Support.
+  * Folia is a new fork of PaperSpigot that adds regionized multithreading to the server.
+  
+
+**Fixed:**
+* `/clear` (or related commands) removing creative tabs.
+* `nms-version` check.
+  * Would incorrectly say you're running an unsupported Minecraft version.
+* `/fakecreative dump` causing the server to crash.
+* Updates and force upgrades causing the server to crash.
+
+
+---
+
 
 <p align="center">
 FakeCreative-v1.0.6-RELEASE
