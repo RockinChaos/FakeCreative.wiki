@@ -2,6 +2,30 @@
 ---
 
 <p align="center">
+FakeCreative-v1.0.8-RELEASE
+</p>
+
+## Changelog
+
+**Added:**
+* 1.21.2/1.21.3 Support ([97dc04d](https://github.com/RockinChaos/ChaosCore/commit/97dc04d0319007af74d2983cb4f1c51c440ab93e))
+
+
+**Fixed:**
+* Mertrics Logging ([d013bcf](https://github.com/RockinChaos/FakeCreative/commit/d013bcfaf9a301867a8b808732b17781b65ed2ee))
+  * Setting Metrics-Logging to false in the config.yml ended up doing nothing because the value wasn't being checked programmatically.
+* isInventoryEmpty compat ([8d2b60c](https://github.com/RockinChaos/ChaosCore/commit/8d2b60cde742189192d685b29a2eec033d297040))
+  * Implements a fallback for when the #isEmpty method is missing from the Bukkit Inventory.
+* memory usage ([5e6d899](https://github.com/RockinChaos/ChaosCore/commit/5e6d899a90b261e893a2caa9ddea80fe9a935eb6))
+* anvil paper packet ([83e3575](https://github.com/RockinChaos/ChaosCore/commit/83e3575f93c0a669654f11b5d65e8635151595ca))
+
+
+**Changed:**
+* GitLab to Jenkins ([ea7c6e0](https://github.com/RockinChaos/FakeCreative/commit/ea7c6e08f5c138fa02dc6bdc690b25501d4994cb))
+
+---
+
+<p align="center">
 FakeCreative-v1.0.7-RELEASE
 </p>
 
