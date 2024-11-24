@@ -18,6 +18,8 @@ FakeCreative-v1.0.8-RELEASE
   * Implements a fallback for when the #isEmpty method is missing from the Bukkit Inventory.
 * memory usage ([5e6d899](https://github.com/RockinChaos/ChaosCore/commit/5e6d899a90b261e893a2caa9ddea80fe9a935eb6))
 * anvil paper packet ([83e3575](https://github.com/RockinChaos/ChaosCore/commit/83e3575f93c0a669654f11b5d65e8635151595ca))
+* SkinsRestorer API ([3eee1f8](https://github.com/RockinChaos/ChaosCore/commit/3eee1f8b0ee2973f9d20e6376deadffa0ed58527))
+  * When SkinsRestorer is in proxy mode or stuck loading it throws errors when initializing.
 
 
 **Changed:**
