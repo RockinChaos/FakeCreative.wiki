@@ -2,6 +2,36 @@
 ---
 
 <p align="center">
+FakeCreative-v1.0.9-RELEASE
+</p>
+
+## Changelog
+
+#### Added:
+
+*   1.21.4 Support ([0d7ae0c](https://github.com/RockinChaos/FakeCreative/commit/0d7ae0cdab841f4456f3f88e56223108d3d1c158))
+*   menu translations ([33260b2](https://github.com/RockinChaos/FakeCreative/commit/33260b23ce44e03d43617b8f43a8abb860d18577))
+*   Spanish translation ([28fa183](https://github.com/RockinChaos/FakeCreative/commit/28fa183bd1867130aaec1c0436cae0d7cf47746b))
+*   German lang ([e4c9d67](https://github.com/RockinChaos/FakeCreative/commit/e4c9d675e9f2ada5eb7b2859da118c6be5b91e14))
+
+#### Fixed:
+
+*   database saving ([2cedc08](https://github.com/RockinChaos/FakeCreative/commit/2cedc08784072e14cde85feac62dd38a0dee8fdd))
+    *   Some values were too large for the table columns.
+*   table purging ([0ee9e53](https://github.com/RockinChaos/FakeCreative/commit/0ee9e5354ed8135105584154c50ccbdd8af98a5c))
+    *   Tables failed to purge if a player argument was missing.
+*   max health attribute ([11726cc](https://github.com/RockinChaos/FakeCreative/commit/11726cc395acdc59e7ee3bde844bf399e56eea9b))
+    *   This was preventing players from returning to their normal max health when exiting creative.
+
+#### Changed:
+* Performance improvement ([71318ac](https://github.com/RockinChaos/ChaosCore/commit/71318ac98c7af587f53b011577ab1454ebfc5164))
+  * Introduces class caching when using Reflections.
+
+
+---
+
+
+<p align="center">
 FakeCreative-v1.0.8-RELEASE
 </p>
 
