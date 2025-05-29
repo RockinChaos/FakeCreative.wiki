@@ -2,6 +2,28 @@
 ---
 
 <p align="center">
+FakeCreative-v1.1.0-RELEASE
+</p>
+
+## Changelog
+
+#### Added:
+
+* Support 1.21.5 ([3f79681](https://github.com/RockinChaos/FakeCreative/commit/3f79681bbbf7987dad966fda4ba9aec393adfa18))
+
+#### Fixed:
+
+* Wait for MySQL connection ([6248e32](https://github.com/RockinChaos/FakeCreative/commit/6248e32e662858ce1241c4785b26901c58ecc86f))
+Now properly waits for the MySQL connection to establish while the server is starting up.
+* ItemMeta is not PotionMeta ([54d6cd1](https://github.com/RockinChaos/ChaosCore/commit/54d6cd11fbef260e87cc8ee577c016d595f74abb))
+* 1.21.5 Paper Spigot deobfuscation ([90230a1](https://github.com/RockinChaos/ChaosCore/commit/90230a101a4baf60348485a46f4fc9f28ad38c3a))
+* SkinsRestorer proxy mode ([a6b191c](https://github.com/RockinChaos/ChaosCore/commit/a6b191c3dabc9d284f1462f9609f7ac81fc1586b))
+    * Fixes the console spam regarding SkinsRestorer being in the unsupported proxy mode.
+
+
+---
+
+<p align="center">
 FakeCreative-v1.0.9-RELEASE
 </p>
 
