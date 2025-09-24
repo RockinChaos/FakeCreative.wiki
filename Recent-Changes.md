@@ -2,6 +2,19 @@
 ---
 
 <p align="center">
+FakeCreative-v1.1.2-RELEASE
+</p>
+
+## Changelog
+
+#### Added:
+
+* Support 1.21.8 ([f69c45e](https://github.com/RockinChaos/FakeCreative/commit/f69c45e925b24e823aef97b21b1530a0cd8ad2ff))
+* Support 1.21.7 ([5442290](https://github.com/RockinChaos/FakeCreative/commit/5442290c5497d791ac753b4468793b4a07d602b6))
+
+---
+
+<p align="center">
 FakeCreative-v1.1.1-RELEASE
 </p>
 
