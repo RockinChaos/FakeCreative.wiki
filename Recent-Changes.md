@@ -2,6 +2,20 @@
 ---
 
 <p align="center">
+FakeCreative-v1.1.3-RELEASE
+</p>
+
+## Changelog
+
+#### Added:
+* Support 1.21.9/1.21.10 ([0cf25dc](https://github.com/RockinChaos/FakeCreative/commit/0cf25dcf8af03dda35da22e4d4c0ea2cdaffd2a8))
+
+#### Fixed:
+* cache isPaper and isFolia ([e051413](https://github.com/RockinChaos/ChaosCore/commit/e051413e6812f752ec82d536a734e0a71d146631))
+
+---
+
+<p align="center">
 FakeCreative-v1.1.2-RELEASE
 </p>
 
