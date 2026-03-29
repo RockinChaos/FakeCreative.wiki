@@ -2,6 +2,105 @@
 ---
 
 <p align="center">
+FakeCreative-v2.0.0-RELEASE
+</p>
+
+## Changelog
+
+#### Added:
+
+*   **Support 1.21.11** ([373c30d](https://github.com/RockinChaos/FakeCreative/commit/373c30dbc60f76b086528967db34c2d272fd843b))
+*   **enable/disable gamemode command aliases** ([1c32a11](https://github.com/RockinChaos/FakeCreative/commit/1c32a1173d2be85acac1ae8fb447d04e93f7243c))
+    *   You can now explicitly disable all gamemode command aliases.
+*   **gamemode command aliases** ([e0bda5f](https://github.com/RockinChaos/FakeCreative/commit/e0bda5f34c08984ded287bdb315cdab955b4b48f))
+    *   You can now change the default aliases for the gamemode command. 
+    * The scope of the gamemode command has been narrowed to strictly handle gamemodes instead of including all FakeCreative commands. 
+    *   Improved feedback messages notifying of incorrect gamemode and unknown target player.
+*   **protect placements and drop placements** ([5fead36](https://github.com/RockinChaos/FakeCreative/commit/5fead36f51a786d8b04d055efa3c729e29b9b0e2))
+    *   Implements Protect-Placements and Drop-Placements preferences. 
+    *   Protect-Placements prevents other users from breaking your placed blocks. 
+    *   Drop-Placements prevents blocks placed in creative from being dropped when broken. This overrides the block-drops preference, so you will not get the block if Drop-Placements is disabled. 
+    *   These new preferences have been added to the config.yml as global preferences so you can easily protect all user builds and prevent creatively placed blocks from being dropped.
+*   **middle click pick item** ([b5988e3](https://github.com/RockinChaos/FakeCreative/commit/b5988e3afc0f306314247aa68ae1553ebb1a265e))
+    *   Minecraft 1.21.4+ introduces packets for middle-clicking a block or entity, allowing for identical functionality to real creative mode pick block. 1.21.4+ now disables the use of the pick item "stick" in favor of the middle click pick item.
+*   **projectile, bucket, and consume count lock** ([7b5fb93](https://github.com/RockinChaos/FakeCreative/commit/7b5fb93e942d70c81245f797dbdfa20ab21d5ede))
+    *   Throwing items like snowballs, shooting arrows, placing water or lava, picking up water or lava with an empty bucket, and consuming items like apples now properly locks the item count.
+*   **individual perference permissions** ([e11c6a9](https://github.com/RockinChaos/FakeCreative/commit/e11c6a90713dfe94cd84a8a6be8519b9dcf90bd5))
+    *   Adds permissions for each individual preference, allowing only specific preferences to be usable rather than all of them through **fakecreative.preferences**. 
+    *   The following permissions have been added; `fakecreative.preference.flight`, `fakecreative.preference.flightspeed`, `fakecreative.preference.breakspeed`, `fakecreative.preference.food` `fakecreative.preference.health`, `fakecreative.preference.hearts`, `fakecreative.preference.hunger`, `fakecreative.preference.burn`, `fakecreative.preference.unbreakable`, `fakecreative.preference.blockdrops`, `fakecreative.preference.swordblock`, `fakecreative.preference.restore`, `fakecreative.preference.god`, `fakecreative.preference.goddelay`, `fakecreative.preference.inventory`, `fakecreative.preference.pickups`, `fakecreative.preference.selfdrops`, `fakecreative.preference.storage`, `fakecreative.preference.protection`, `fakecreative.preference.dropplacements`, and `fakecreative.preferences.*`
+*   **translatable update messages** ([88904e8](https://github.com/RockinChaos/FakeCreative/commit/88904e828babf5ae79b80527f9d83d7e39ec0856))
+
+#### Fixed:
+
+*   **breaking entities not dropping outside creative** ([c647cec](https://github.com/RockinChaos/FakeCreative/commit/c647cec7f838f6d471b3d9a0ba58f2eed46491f6))
+*   **skinsrestorer hang** ([ed38ae9](https://github.com/RockinChaos/FakeCreative/commit/ed38ae9b03d3e61f5112e817ad0253a414f1b24e))
+*   **drop placements with itemframes** ([fad4601](https://github.com/RockinChaos/FakeCreative/commit/fad46019e5ef420979bb23bce3145b5ae84cda4c))
+    *   Fixes projectiles dropping the itemframe when broken with drop placements disabled. Fixes items placed in itemframes dropping when damaged, with drop placements disabled.
+*   **blank spots in creative Menu for Legacy Minecraft Versions** ([708092e](https://github.com/RockinChaos/FakeCreative/commit/708092e2339d595ec91255280537026c75e2711e))
+*   **hotbar menu return button lore** ([2ea21fd](https://github.com/RockinChaos/FakeCreative/commit/2ea21fde0e5025eb5f890a79bab10d5035e73fc7))
+    *   Fixes the lore for the return button when viewing the items for a saved hotbar.
+*   **invulnerable on Minecraft 1.8** ([447ff67](https://github.com/RockinChaos/FakeCreative/commit/447ff67e319abe5781358243bfa1b55bbd994bba))
+    *   Fixes an edge case when setting a player to god mode in Minecraft 1.8, which could cause an error to be thrown.
+*   **ghost items** ([237f648](https://github.com/RockinChaos/FakeCreative/commit/237f6487b066111ced53c9d2a71e96cc805d1c3e))
+    *   Fixes item ghosting on Legacy Minecraft Versions when interacting with the creative menu.
+*   **pick item interacting with entities and containers** ([5426de2](https://github.com/RockinChaos/FakeCreative/commit/5426de2fd0dc60bec1c8ee2cb9ff4a6d4b937f6e))
+    *   Prevents the pick item from being placed in entities and from opening containers when you are trying to pick item.
+*   **persist data** ([5abf601](https://github.com/RockinChaos/FakeCreative/commit/5abf601ac6a640913efbabca1972c70da8262e57))
+*   **health values** ([8cc7366](https://github.com/RockinChaos/FakeCreative/commit/8cc736632f405c773b99d69dd4da779f6a626d67))
+    *   Fixes survival health value not properly being restored in some cases. Fixes extremely rare "Player tried to crash the server with a large health attribute" errors. This would primarily result in configuring creative health values that are higher than what is possible.
+*   **silent gamemode changes** ([2d87fd6](https://github.com/RockinChaos/FakeCreative/commit/2d87fd6923cc4c8e48afa798996c54114b2197fc))
+*   **infinite invulnerability** ([5e9d0f1](https://github.com/RockinChaos/FakeCreative/commit/5e9d0f14ae84993d25fbcf889027aab55697fdf0))
+    *   Fixes an issue where the player remains invulnerable when hard reloading the server.
+*   **clearing creative tabs** ([1cac0ea](https://github.com/RockinChaos/FakeCreative/commit/1cac0ead73fc1f639762576178ff818f3e3d2edb))
+    *   Fixes an issue on newer Minecraft versions where creative tabs would be cleared but not restored.
+*   **creative flight on world switch** ([2eaee81](https://github.com/RockinChaos/FakeCreative/commit/2eaee81ab68467960332c0bfaa87f35470ba7db2))
+    *   Fixes players not being allowed to fly when switching worlds despite being in creative.
+*   **creative tabs ghosting** ([1a98e14](https://github.com/RockinChaos/FakeCreative/commit/1a98e14a15fdfd7603ee11f76d145e4d6aef29da))
+    *   Fixes invisible creative tabs on Legacy Minecraft Versions.
+*   **offhand count lock** ([ca36e8e](https://github.com/RockinChaos/FakeCreative/commit/ca36e8e07bc37d6954f72823871a8aab3c903631))
+    *   Fixes offhand item consuming blocks when placed in creative.
+*   **storing items on entities** ([7a88ccc](https://github.com/RockinChaos/FakeCreative/commit/7a88ccc48e241e2170938b60231480ba52ed3b55))
+    *   Fixes the fake creative item-store preference being applied while outside of the fake creative gamemode.
+*   **folia delay ticks exception** ([c0b78bc](https://github.com/RockinChaos/ChaosCore/commit/c0b78bc661e9291ca52b02d5e9b173ed9b281c7a))
+*   **windowId on paperspigot** ([4f0728a](https://github.com/RockinChaos/ChaosCore/commit/4f0728a51b3962978cd45ce5be26559e4b0ed793))
+*   **database failure when isClosed not supported** ([63590ef](https://github.com/RockinChaos/ChaosCore/commit/63590ef7fec64d45a3d98a2494641e1faeebabcc))
+    *   Fixes a major bug that prevented data from being fetched from the database when the isClosed method wasn't implemented in the specific sql driver version. 
+    *   The fallback is to assume connections aren't closed to allow the statement to try executing. If it fails, the connection will then be assumed closed and tries to get the connection again.
+*   **rendering menu pages that do not exist** ([cec60a0](https://github.com/RockinChaos/ChaosCore/commit/cec60a062cc82640075de3b628b21f5b5b768996))
+*   **updateInventory** ([9abb123](https://github.com/RockinChaos/ChaosCore/commit/9abb123a5449f1ee999da02e4cefacb6ccbe1bcb))
+    *   Fixes the updateInventory function in Legacy Minecraft Versions due to incorrectly not using the windowId. This fixes ghost items when viewing an open container.
+*   **implement proper reflections caching** ([ed16760](https://github.com/RockinChaos/ChaosCore/commit/ed167601876713c5c38a08a7b8f67c69a2634fb5))
+    *   Improves performance, especially on papers new on-the-fly remapping, which is not performant.
+
+#### Changed:
+
+*   **rework itemframe behavior** ([80c7d10](https://github.com/RockinChaos/FakeCreative/commit/80c7d10ba7add51d99e599853bf766807ce62d05))
+*   **implement proper reflections caching** ([450083a](https://github.com/RockinChaos/FakeCreative/commit/450083ad7407ab7325f36aacb803401725a0ef56))
+    *   Improves performance on server forks utilizing on-the-fly remapping.
+*   **prevent use of blacklisted items** ([14605d4](https://github.com/RockinChaos/FakeCreative/commit/14605d4de6220747326607dae51bee5e51018083))
+    *   If the player manages to get ahold of a blacklisted item while in creative, they will no longer be allowed to use it.
+*   **rework break speed** ([e6232e0](https://github.com/RockinChaos/FakeCreative/commit/e6232e03b6b60633be8b0af0b33296e572e69ee2))
+    *   Completely reworks block breaking, making it more reliable and functioning closer to normal creative. Implements entities into the break speed, allowing instant breaking of armor stands.
+*   **tweak item cloning from creative menu** ([775d8b1](https://github.com/RockinChaos/FakeCreative/commit/775d8b1dbadec16656686a8f984abfa6164d6535))
+    *   Tweaks the behavior slightly to be identical to how real creative mode functions.
+*   **heavily rework pick item** ([62cd21b](https://github.com/RockinChaos/FakeCreative/commit/62cd21b975d3c9363866e921a00f4c31f26a7fed))
+    *   Reworks the pick item to function a lot closer to real creative pick item. 
+    *   Pick item will now be locked to the last hotbar slot. 
+    *   Picked items will be given closest to the pick item slot whenever possible. 
+    *   Fixes pick item on entities for Legacy Minecraft Versions.
+*   **prevent null data** ([2094256](https://github.com/RockinChaos/FakeCreative/commit/2094256e6110530d43a17cbf3c6c4d7be4e20e64))
+*   **reload will now refresh active creative players** ([8035fb1](https://github.com/RockinChaos/FakeCreative/commit/8035fb132c363cf2ac722e8529080f4ad5725e24))
+    *   Executing the `/fakecreative reload` command will now refresh the settings of active creative mode players.
+*   **handle menu edge cases** ([4750e90](https://github.com/RockinChaos/FakeCreative/commit/4750e90d4ae8f2f11e5a5bf0053fb3afa49b2e11))
+*   **add new items to creative menu** ([87580a4](https://github.com/RockinChaos/FakeCreative/commit/87580a44f1c97cbaba374718995a44596916219f))
+    *   Creative menu tabs have been updated to show newer items that have been added for their respective categories.
+
+#### Removed
+*  **ProtocolLib as soft depend** ([544744c](https://github.com/RockinChaos/FakeCreative/commit/544744c5cff6623ca5b3678025a661f44673d623))
+
+---
+
+<p align="center">
 FakeCreative-v1.1.3-RELEASE
 </p>
 
