@@ -2,6 +2,31 @@
 ---
 
 <p align="center">
+FakeCreative-v2.0.1-RELEASE
+</p>
+
+## Changelog
+
+#### Added:
+
+*   **mob targeting preference** ([b1474fc](https://github.com/RockinChaos/FakeCreative/commit/b1474fc06a61748cb5d7dfc18898180450ac4d69))
+*   **instant portal preference** ([74316b9](https://github.com/RockinChaos/FakeCreative/commit/74316b946c438585ddeb90599b4e74a59b64fd4b))
+*   **Support 26.2** ([4b3d724](https://github.com/RockinChaos/FakeCreative/commit/4b3d7247435887e68cedef16b937d563984f0b5a))
+*   **Support 26.1/26.1.1/26.1.2** ([6b6d527](https://github.com/RockinChaos/FakeCreative/commit/6b6d5276f0627685f04d50ae6270ced681c8b3b1))
+
+#### Fixed:
+
+*   **crafting tabs not restoring when exiting the end portal** ([41ba22b](https://github.com/RockinChaos/FakeCreative/commit/41ba22b91811d9ac3776d822e4aacff7f1db529b))
+*   **remove creative tabs on death** ([1717ed4](https://github.com/RockinChaos/FakeCreative/commit/1717ed4959c594d07553126ea9f244d9b472ddf5))
+*   **fix(listeners): keep player movement handling on the server thread** ([f8d912f](https://github.com/RockinChaos/FakeCreative/commit/f8d912f98620bf09230b0e6b053af327025314a1))
+*   **fix(preferences): persist normalized numeric values** ([9d278dc](https://github.com/RockinChaos/FakeCreative/commit/9d278dc6f388e86baf13d4a2f47f2dc2f658e280))
+*   **anvil container on 1.12** ([bda6a42](https://github.com/RockinChaos/ChaosCore/commit/bda6a426d0b86173865b054d77e4c7ef50dbd6f8))
+*   **SkinsRestorer throwing errors** ([2c071ef](https://github.com/RockinChaos/ChaosCore/commit/2c071efcd77b7253b47544a4509cf45676858c38))
+*   **fix(protocol): restore scheduling and reload safety** ([85ccbce](https://github.com/RockinChaos/ChaosCore/commit/85ccbcee78eb6559208ade9d2f523516c080e603))
+
+---
+
+<p align="center">
 FakeCreative-v2.0.0-RELEASE
 </p>
 
